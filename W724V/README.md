@@ -10,6 +10,9 @@ Just like other routers this one has a default configuration file that is used t
 <br>The password that was used to encrypt these files is `jErRy`.
 <br>You can use the script `decrypt_default.py` to decrypt them.
 
+## Config Backup
+You can use the `cfg_tool.py` script to decrypt the `Speedport_W_724V_...config` file to an XML file.
+
 ## Passwords
 `/etc/passwd_file` defines user root with password `root`, the salt is `$1$pWjeboqR$` while `/etc/shadow_file` has the same `root` password but with `qGmxLn8v` as the salt.
 <br>There's also a file called `/etc/ClientPassword` containing `zhkankfLYoO969zB`
